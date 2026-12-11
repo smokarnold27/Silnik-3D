@@ -145,7 +145,7 @@
   <ItemGroup>
     <ClCompile Include="Engine.cpp" />
     <ClCompile Include="FreeGlutObjects.cpp" />
-    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Silnik 3D.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Engine.h" />
