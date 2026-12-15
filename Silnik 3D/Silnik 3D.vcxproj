@@ -143,13 +143,45 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="DrawableObject.cpp" />
     <ClCompile Include="Engine.cpp" />
     <ClCompile Include="FreeGlutObjects.cpp" />
-    <ClCompile Include="Silnik 3D.cpp" />
+    <ClCompile Include="GameObject.cpp" />
+    <ClCompile Include="IndexedCube.cpp" />
+    <ClCompile Include="LetterA.cpp" />
+    <ClCompile Include="LineLoopObject.cpp" />
+    <ClCompile Include="LinesObject.cpp" />
+    <ClCompile Include="LineStripObject.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Camera.cpp" />
+    <ClCompile Include="PointsObject.cpp" />
+    <ClCompile Include="Primitive.cpp" />
+    <ClCompile Include="ShapeObject.cpp" />
+    <ClCompile Include="TransformableObject.cpp" />
+    <ClCompile Include="TriangleFanObject.cpp" />
+    <ClCompile Include="TrianglesObject.cpp" />
+    <ClCompile Include="TriangleStripObject.cpp" />
+    <ClCompile Include="UpdatableObject.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="DrawableObject.h" />
     <ClInclude Include="Engine.h" />
     <ClInclude Include="FreeGlutObjects.h" />
+    <ClInclude Include="GameObject.h" />
+    <ClInclude Include="IndexedCube.h" />
+    <ClInclude Include="LetterA.h" />
+    <ClInclude Include="LineLoopObject.h" />
+    <ClInclude Include="LinesObject.h" />
+    <ClInclude Include="LineStripObject.h" />
+    <ClInclude Include="Camera.h" />
+    <ClInclude Include="PointsObject.h" />
+    <ClInclude Include="Primitive.h" />
+    <ClInclude Include="ShapeObject.h" />
+    <ClInclude Include="TransformableObject.h" />
+    <ClInclude Include="TriangleFanObject.h" />
+    <ClInclude Include="TrianglesObject.h" />
+    <ClInclude Include="TriangleStripObject.h" />
+    <ClInclude Include="UpdatableObject.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
